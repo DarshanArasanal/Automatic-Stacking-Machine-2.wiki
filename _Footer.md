@@ -1,0 +1,1 @@
+WORK SMART NOT HARD..!!

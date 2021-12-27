@@ -1,4 +1,4 @@
-Welcome to the Automatic-Stacking-Machine-2 wiki!
+Welcome to the **Automatic-Stacking-Machine-2** wiki!
 
 
 **Team Members**:

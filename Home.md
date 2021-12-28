@@ -27,12 +27,13 @@ Welcome to the **Automatic-Stacking-Machine-2** wiki!
 # PROJECT PROGRESS
 
 ***
+
 | Sl. No. | Project/Idea | Functions/Working | Components | Mechanism/Principle | Link/Site | Team Member's Roll No. and Name  |
 |---------|--------------|-------------------|------------|---------------------|-----------|----------------------------------|
 |   1.    |              |                   |            |                     |           |  Maltesh                         |
 |   2.    |              |                   |            |                     |           |  Rukmini                         |
 |   3.    |              |                   |            |                     |           |  Darshan                         |  
-
+|   4.    |              |                   |            |                     |           |  Nandana                         | 
 
 ***
   
